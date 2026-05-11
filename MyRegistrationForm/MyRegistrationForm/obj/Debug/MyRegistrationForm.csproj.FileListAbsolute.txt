@@ -1,0 +1,10 @@
+C:\Users\Rachelle Rivera\source\repos\MyRegistrationForm\MyRegistrationForm\bin\Debug\MyRegistrationForm.exe.config
+C:\Users\Rachelle Rivera\source\repos\MyRegistrationForm\MyRegistrationForm\bin\Debug\MyRegistrationForm.exe
+C:\Users\Rachelle Rivera\source\repos\MyRegistrationForm\MyRegistrationForm\bin\Debug\MyRegistrationForm.pdb
+C:\Users\Rachelle Rivera\source\repos\MyRegistrationForm\MyRegistrationForm\obj\Debug\MyRegistrationForm.csproj.AssemblyReference.cache
+C:\Users\Rachelle Rivera\source\repos\MyRegistrationForm\MyRegistrationForm\obj\Debug\MyRegistrationForm.Form1.resources
+C:\Users\Rachelle Rivera\source\repos\MyRegistrationForm\MyRegistrationForm\obj\Debug\MyRegistrationForm.Properties.Resources.resources
+C:\Users\Rachelle Rivera\source\repos\MyRegistrationForm\MyRegistrationForm\obj\Debug\MyRegistrationForm.csproj.GenerateResource.cache
+C:\Users\Rachelle Rivera\source\repos\MyRegistrationForm\MyRegistrationForm\obj\Debug\MyRegistrationForm.csproj.CoreCompileInputs.cache
+C:\Users\Rachelle Rivera\source\repos\MyRegistrationForm\MyRegistrationForm\obj\Debug\MyRegistrationForm.exe
+C:\Users\Rachelle Rivera\source\repos\MyRegistrationForm\MyRegistrationForm\obj\Debug\MyRegistrationForm.pdb
